@@ -1,0 +1,10 @@
+# Docs Directory
+
+Folder untuk dokumentasi & demo assets.
+
+## Files yang sebaiknya ada:
+- `demo.gif` — Demo animation untuk README
+- `screenshot_*.png` — Screenshots aplikasi
+- `architecture.png` — Diagram arsitektur
+- `SETUP.md` — Setup guide
+- `DEPLOYMENT.md` — Deployment guide

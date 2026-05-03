@@ -1,0 +1,13 @@
+# Dataset directory
+
+Dataset files akan didownload ke folder ini saat menjalankan:
+
+```bash
+python -m src.download_dataset
+```
+
+Files yang akan dibuat:
+- `indonesian_legal_qa.parquet` — Full dataset (~35 MB)
+- `sample_data.json` — Sample 50 rows untuk quick testing
+
+⚠️ **Folder ini di-gitignore** — file dataset tidak ter-upload ke GitHub.
