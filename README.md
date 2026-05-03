@@ -335,11 +335,11 @@ Dataset license: Apache 2.0 (Azzindani/Indonesian_Legal_QA)
 
 ## Author / 作者
 
-**[Your Name]**
+**[Embun Ventani]**
 
-- GitHub: [@your-username](https://github.com/your-username)
-- LinkedIn: [your-name](https://linkedin.com/in/your-name)
-- Email: your.email@example.com
+- GitHub: [@Venta02](https://github.com/Venta02)
+- LinkedIn: [embun ventani](https://linkedin.com/in/embun-ventani-34ba50206)
+- Email: embunventa02@gmail.com
 
 ---
 
